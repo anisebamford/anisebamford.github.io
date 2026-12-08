@@ -165,7 +165,7 @@
     }
     "default": {
       "title": null,
-      "highlightedSkills": ["TypeScript", "React", "Git"],
+      "highlightedSkills": ["TypeScript", "React", "Git"]
     } 
   }
 }
